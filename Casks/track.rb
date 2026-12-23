@@ -1,6 +1,6 @@
 cask "track" do
-  version "0.3.0"
-  sha256 "99eb84d1cee7b24c274b7b6ccf24babbe7d0c2e12128a365ecb822e23b87b271"
+  version "0.0.4"
+  sha256 "650b8193a7aaeecf88bfee6393ed7368dfa794c3064ebb5f7930f40191d65c95"
 
   url "https://github.com/OneZee23/track/releases/download/v#{version}/Track-#{version}-macos-arm64.zip"
   name "Track"
